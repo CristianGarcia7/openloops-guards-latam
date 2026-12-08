@@ -1,0 +1,50 @@
+{
+  "name": "openloops-guards-latam",
+  "version": "0.1.0",
+  "description": "Openloops input guards that block Latin American national ID and tax numbers (CPF, CNPJ, RUT, CUIT, CURP, NIT), validated by check digit",
+  "keywords": [
+    "openloops",
+    "guardrails",
+    "ai-agents",
+    "pii",
+    "latam",
+    "cpf",
+    "cnpj",
+    "rut",
+    "cuit",
+    "curp",
+    "nit"
+  ],
+  "license": "MIT",
+  "author": "Cristian García",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CristianGarcia7/openloops-guards-latam.git"
+  },
+  "homepage": "https://github.com/CristianGarcia7/openloops-guards-latam#readme",
+  "bugs": "https://github.com/CristianGarcia7/openloops-guards-latam/issues",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "openloops": ">=0.27.0 <1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "nanosaas": "^0.15.0",
+    "openloops": "^0.27.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
